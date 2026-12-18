@@ -8,7 +8,7 @@ This repository contains the official community guidelines that apply to members
 
 Our goal is to maintain a welcoming, organized, respectful, and productive environment for players, developers, contributors, and community members.
 
-📖 Community Guidelines
+# 📖 Community Guidelines
 
 Please read the following documents before participating in our community.
 
@@ -16,7 +16,7 @@ Document| Description
 "PixelGuidelines.md" (PixelGuidelines.md)| Complete and detailed community rules.
 "QuickRules.md" (QuickRules.md)| A condensed summary of the essential rules.
 
-Important Information
+# Important Information
 
 - All community members are expected to follow the published guidelines.
 - Rules apply across our Discord server and other officially managed community spaces.
@@ -24,7 +24,7 @@ Important Information
 - Ignorance of the rules does not exempt anyone from moderation.
 - PixelPower Studio reserves the right to update these guidelines when necessary.
 
-Reporting Violations
+# Reporting Violations
 
 If you encounter inappropriate behavior, rule violations, suspicious activity, or security concerns, please report them through the appropriate support channels.
 
